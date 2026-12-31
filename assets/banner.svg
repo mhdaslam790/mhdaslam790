@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Hi, I'm Aslam. I build things with Go and Flutter.">
+<rect width="840" height="220" rx="14" fill="#0b1f2a"/>
+<path d="M520 110H790" stroke="#00add8" stroke-width="2" opacity=".55"/>
+<circle r="5" fill="#ffb454"><animateMotion dur="3s" repeatCount="indefinite" path="M560 110H760"/></circle>
+<g fill="#0b1f2a" stroke="#00add8" stroke-width="2.5">
+<rect x="484" y="84" width="92" height="52" rx="8"/><rect x="616" y="84" width="72" height="52" rx="8"/><rect x="728" y="84" width="72" height="52" rx="8"/>
+</g>
+<g fill="#e6f7fb" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17" text-anchor="middle">
+<text x="530" y="116">Flutter</text><text x="652" y="116">Go</text><text x="764" y="116">SQL</text>
+</g>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="40" y="106" fill="#fff" font-size="46" font-weight="700">Hi, I'm Aslam</text>
+<text x="40" y="146" fill="#7fd6eb" font-size="22">I build things with Go and Flutter</text>
+</g>
+</svg>
