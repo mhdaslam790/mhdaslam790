@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 290" role="img" aria-label="Terminal: kiln diff creates a migration, kiln lint checks it, kiln migrate up applies it">
+<style>
+text{font:17px ui-monospace,Menlo,Consolas,monospace;fill:#b7c9d1}
+.c{fill:#fff;font-weight:600}.p{fill:#00add8}.k{fill:#7ee787}
+.l{animation:s .4s both}
+@keyframes s{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.l{animation:none}}
+</style>
+<rect width="840" height="290" rx="14" fill="#0b1f2a"/>
+<circle cx="28" cy="26" r="6" fill="#ff5f57"/><circle cx="48" cy="26" r="6" fill="#febc2e"/><circle cx="68" cy="26" r="6" fill="#28c840"/>
+<text class="l c" style="animation-delay:.3s" x="28" y="76"><tspan class="p">$</tspan> kiln diff add_todo_due_at</text>
+<text class="l" style="animation-delay:1.1s" x="28" y="104">created database/migrations/20261205164623_add_todo_due_at.go</text>
+<text class="l c" style="animation-delay:2s" x="28" y="150"><tspan class="p">$</tspan> kiln lint</text>
+<text class="l" style="animation-delay:2.8s" x="28" y="178">checked 1 pending migration(s): <tspan class="k">0 error(s), 0 warning(s)</tspan>, 0 info</text>
+<text class="l c" style="animation-delay:3.7s" x="28" y="224"><tspan class="p">$</tspan> kiln migrate up</text>
+<text class="l" style="animation-delay:4.5s" x="28" y="252"><tspan class="k">migrated up</tspan> 20261205164623_add_todo_due_at (0s)</text>
+</svg>
